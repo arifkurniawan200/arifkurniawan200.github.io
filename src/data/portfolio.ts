@@ -205,8 +205,8 @@ export const CONTACT_LINKS: ContactLink[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    value: 'linkedin.com/in/arifkurniawan200',
-    href: 'https://linkedin.com/in/arifkurniawan200',
+    value: 'linkedin.com/in/arifkurniawan0906',
+    href: 'https://linkedin.com/in/arifkurniawan0906',
     color: '#0A66C2',
     external: true
   },
